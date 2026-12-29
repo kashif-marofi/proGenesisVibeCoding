@@ -1,0 +1,17 @@
+{
+  "name": "vibe-coding-module",
+  "version": "1.0.0",
+  "description": "PRO GENESIS — Vibe Coding Module Portal (CEGA, NED University)",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
